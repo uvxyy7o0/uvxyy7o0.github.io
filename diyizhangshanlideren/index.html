@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一章山里的人桃花沟_桃花沟山谷故事_山里人家山野生活</title>
+<meta name="description" content="《第一章山里的人桃花沟》带你走进桃花沟山谷，讲述山里人家一年四季的山野生活、桃花沟的物产故事、徒步路线与民宿体验，记录山谷里的烟火气息。">
+<meta name="keywords" content="第一章山里的人桃花沟,桃花沟,山里的人,山谷故事,山野生活">
+<meta name="author" content="桃花沟山谷故事">
+<meta property="og:title" content="第一章山里的人桃花沟_桃花沟山谷故事_山里人家山野生活">
+<meta property="og:description" content="从第一章山里的人桃花沟开始，认识山谷里的每一户人家、每一条溪流与每一片桃花林。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green-900:#1f3b2f;
+  --green-700:#2c5641;
+  --green-500:#3f7d5c;
+  --green-200:#cfe3d6;
+  --peach-500:#d96b63;
+  --peach-300:#f2a79c;
+  --peach-100:#fbe8e4;
+  --sand-50:#f7f5ef;
+  --sand-100:#efeae0;
+  --ink-900:#1b2421;
+  --ink-600:#4a5a52;
+  --ink-400:#7c8b84;
+  --white:#fdfdfb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,59,47,.10);
+  --shadow-lg:0 18px 48px rgba(31,59,47,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink-900);
+  background:var(--sand-50);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-700);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus{color:var(--peach-500);outline:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--peach-300);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,4.6vw,2.7rem);}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.1rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--green-700);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0;}
+.skip-link:focus{left:0;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,253,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--sand-100);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;color:var(--green-900);letter-spacing:.02em;}
+.brand-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(140deg,var(--green-500),var(--peach-500));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--green-200);border:0;color:var(--green-900);
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-600);padding:.35rem 0;position:relative;}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--peach-500);
+  transform:scaleX(0);transform-origin:left;transition:transform .28s ease;border-radius:2px;
+}
+.main-nav a:hover::after,.main-nav a:focus-visible::after,.main-nav a.active::after{transform:scaleX(1);}
+.main-nav a.active{color:var(--green-900);}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;background:var(--green-900);color:#f4f7f4;}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(105deg,rgba(31,59,47,.94) 0%,rgba(31,59,47,.72) 48%,rgba(217,107,99,.28) 100%);
+  z-index:1;
+}
+.hero figure{margin:0;position:absolute;inset:0;}
+.hero figure img{width:100%;height:100%;object-fit:cover;opacity:.55;}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.5rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--peach-300);border:1px solid rgba(242,167,156,.45);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;max-width:18em;margin-bottom:.7em;}
+.hero h1 em{font-style:normal;color:var(--peach-300);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);max-width:38em;color:#dbe7df;margin-bottom:1.8rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s ease,background .22s ease,color .22s ease,box-shadow .22s ease;
+}
+.btn-primary{background:var(--peach-500);color:#fff;box-shadow:0 10px 24px rgba(217,107,99,.32);}
+.btn-primary:hover,.btn-primary:focus{background:#c95c54;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);transform:translateY(-2px);color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.6rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.5rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#b9cdc1;}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .kicker{font-size:.8rem;letter-spacing:.18em;color:var(--peach-500);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+.section-head p{color:var(--ink-600);margin:0;}
+.alt{background:var(--sand-100);}
+.alt-white{background:var(--white);}
+
+/* Story layout */
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:start;}
+.story-text p{color:var(--ink-600);}
+.quote-block{
+  background:var(--white);border-left:4px solid var(--peach-500);
+  padding:1.3rem 1.5rem;border-radius:0 var(--radius) var(--radius) 0;box-shadow:var(--shadow);
+  margin:1.6rem 0;color:var(--ink-900);font-size:1.02rem;
+}
+.quote-block cite{display:block;margin-top:.6rem;font-style:normal;font-size:.85rem;color:var(--ink-400);}
+.figure-card{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--white);}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.figure-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--ink-600);background:var(--white);}
+.fig-hover img{transition:transform .6s ease;}
+.fig-hover:hover img{transform:scale(1.05);}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.3rem;}
+.timeline li{
+  display:grid;grid-template-columns:5.2rem 1fr;gap:1.1rem;
+  background:var(--white);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.timeline li:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.timeline .month{font-weight:800;color:var(--peach-500);font-size:.98rem;border-right:1px solid var(--sand-100);}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--ink-600);font-size:.93rem;}
+
+/* Cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.3rem;}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease;
+  border:1px solid rgba(31,59,47,.06);
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .7s ease;}
+.card:hover .card-media img{transform:scale(1.07);}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(253,253,251,.94);
+  color:var(--green-900);font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .4rem;font-size:1.06rem;}
+.card-body p{margin:0 0 .9rem;color:var(--ink-600);font-size:.92rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-400);}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{position:relative;flex:1 1 15rem;min-width:12rem;}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:999px;border:1px solid var(--sand-100);
+  background:var(--white);font-size:.95rem;color:var(--ink-900);font-family:inherit;
+  transition:border-color .22s ease,box-shadow .22s ease;
+}
+.search-box input:focus{outline:none;border-color:var(--green-500);box-shadow:0 0 0 4px rgba(63,125,92,.14);}
+.search-box::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--ink-400);font-size:1.05rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--green-200);background:transparent;color:var(--green-700);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .22s ease;font-family:inherit;
+}
+.chip:hover{background:var(--green-200);color:var(--green-900);}
+.chip.selected,.chip[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#fff;}
+.filter-note{font-size:.86rem;color:var(--ink-400);margin:.2rem 0 1rem;min-height:1.3em;}
+.empty-state{padding:2rem 1rem;text-align:center;color:var(--ink-400);background:var(--white);border-radius:var(--radius);}
+
+/* Note / article list */
+.note-list{display:grid;gap:1.1rem;}
+.note{
+  background:var(--white);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+  transition:box-shadow .25s ease,transform .25s ease;
+}
+.note:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);}
+.note-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.7rem;margin-bottom:.4rem;}
+.note-head h3{margin:0;font-size:1.08rem;}
+.note-date{font-size:.8rem;color:var(--ink-400);}
+.note p{color:var(--ink-600);font-size:.94rem;margin:0 0 .9rem;}
+.note-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--sand-50);border:1px solid var(--sand-100);
+  color:var(--ink-600);font-size:.85rem;font-weight:600;padding:.38rem .85rem;border-radius:999px;
+  cursor:pointer;font-family:inherit;transition:all .2s ease;
+}
+.act:hover{border-color:var(--peach-300);color:var(--peach-500);background:var(--peach-100);}
+.act.liked{background:var(--peach-500);border-color:var(--peach-500);color:#fff;}
+.act.saved{background:var(--green-700);border-color:var(--green-700);color:#fff;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:var(--white);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;border:1px solid rgba(31,59,47,.06);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink-900);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s ease;
+}
+.faq-q:hover{background:var(--sand-50);}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--peach-500);font-weight:600;transition:transform .28s ease;flex:0 0 auto;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:32rem;padding-bottom:1.1rem;}
+.faq-a p{margin:0;color:var(--ink-600);font-size:.94rem;}
+
+/* Gallery strip */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.9rem;}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform .7s ease;}
+.gallery figure:hover img{transform:scale(1.08);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem .8rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(to top,rgba(31,59,47,.88),rgba(31,59,47,0));
+}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--green-700),var(--green-900));
+  color:#eef4ef;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:#c7dacf;margin:0;font-size:.95rem;}
+.cta-band .btn-primary{width:100%;}
+
+/* Footer */
+.site-footer{background:var(--green-900);color:#b9cdc1;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer a{color:#b9cdc1;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus{color:var(--peach-300);}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa79a;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--green-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:300;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(27,36,33,.55);display:none;place-items:center;z-index:250;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal textarea{
+  width:100%;min-height:6rem;border-radius:12px;border:1px solid var(--sand-100);padding:.8rem;
+  font-family:inherit;font-size:.94rem;margin-bottom:.8rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--green-700);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:220;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--peach-500);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .story-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--sand-100);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:26rem;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1.2rem 1rem;}
+  .main-nav li{border-bottom:1px solid var(--sand-100);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.85rem 0;}
+  .hero-stats{gap:1.4rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .timeline li{grid-template-columns:1fr;gap:.4rem;}
+  .timeline .month{border-right:0;border-bottom:1px solid var(--sand-100);padding-bottom:.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .to-top{bottom:1rem;right:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"桃花沟山谷故事",
+  "alternateName":"第一章山里的人桃花沟",
+  "url":"https://taohuagou-valley.example.com/",
+  "description":"《第一章山里的人桃花沟》品牌官网，记录桃花沟山谷里的山里人家、物产风土与四季山野生活。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://taohuagou-valley.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"桃花沟山谷故事",
+  "url":"https://taohuagou-valley.example.com/",
+  "logo":"https://taohuagou-valley.example.com/logo.png",
+  "foundingDate":"2019",
+  "address":{
+    "@type":"PostalAddress",
+    "addressRegion":"山谷地区",
+    "addressCountry":"CN"
+  },
+  "sameAs":["https://taohuagou-valley.example.com/weibo"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">桃</span>
+      <span>第一章山里的人桃花沟</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">山谷开篇</a></li>
+        <li><a href="#families">山里人家</a></li>
+        <li><a href="#seasons">四季山野</a></li>
+        <li><a href="#routes">徒步路线</a></li>
+        <li><a href="#notes">山野手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <figure>
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1800&q=70" alt="桃花沟清晨的山谷与薄雾，山坡上的桃花林在晨光中泛着浅粉色">
+    </figure>
+    <div class="wrap hero-inner">
+      <span class="eyebrow">山谷手记 · 开篇</span>
+      <h1 id="hero-title">第一章山里的人桃花沟：山谷里<em>慢慢过日子</em>的人家</h1>
+      <p class="hero-lead">桃花沟藏在两道山脊之间，沟口窄，沟里宽。第一章节里出场的人，都是沿着这条沟活了半辈子的山里人：他们认得每一片桃林的花期，也记得每一条溪水的深浅。走进桃花沟，先认识山里的人，再谈山野的风景。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#families">认识山里人家</a>
+        <a class="btn btn-ghost" href="#routes">查看徒步路线</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>7.8 公里</strong><span>桃花沟主沟长度</span></div>
+        <div><strong>42 户</strong><span>沟内常住户数</span></div>
+        <div><strong>3 月</strong><span>桃花集中花期</span></div>
+        <div><strong>12 处</strong><span>可停留观景点</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="alt-white">
+    <div class="wrap">
+      <div class="story-grid">
+        <div class="story-text">
+          <div class="section-head">
+            <span class="kicker">Chapter 01 · 开篇</span>
+            <h2>为什么第一章说的不是风景，而是人</h2>
+          </div>
+          <p>桃花沟的名字来得直接。沟口往东走不到五百步，有一道石砌的矮墙，墙后就是成片的桃林。每年三月，花开得急，山里人说，花来得急，人就得赶早，早上六点采蜜的、七点开路的、八点剪枝的，都在桃花沟里错开。</p>
+          <p>写桃花沟，很容易只写风景，但真正让这条沟活起来的，是山里的人。他们住在溪水边，屋顶是青瓦，院墙用当地的青石垒起，门口晾着今年新采的野茶，灶台上煮着山泉水。山里人的作息比城里人慢半拍，可是每一步都踩得实在。</p>
+          <blockquote class="quote-block">
+            “桃花沟的人不怕慢，就怕错过。春天花开十天，错过了要等一年。”
+            <cite>—— 桃花沟沟口，守林的老周</cite>
+          </blockquote>
+          <p>第一章里出现的每一位山里人，都有自己守着的那一片山林。有人守着桃林，有人守着蜂场，有人守着半山腰的老屋。他们之间的故事不复杂，无非是谁家的桃子今年甜一点，谁家的柴火今年的干一些。这样的日常，就是桃花沟最真实的样子。</p>
+          <p>对本页来说，“第一章山里的人桃花沟”不是一句标题式的拼贴，而是一个具体的入口：从这里开始，了解桃花沟的山里人如何生活、如何与季节相处、如何在一条沟里把日子过得开阔。</p>
+        </div>
+        <figure class="figure-card fig-hover">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="桃花沟半山腰的山里人家，青瓦老屋与院前的石阶">
+          <figcaption>桃花沟半山腰的老屋，门前石阶被山里人踩了几十年。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="families">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Families</span>
+        <h2>桃花沟的山里人家：五户常住人家</h2>
+        <p>桃花沟里常住的有四十多户，其中五户最常被提起。他们各自守着一段沟壑、一片林子或一条溪流，也是第一章里出场的山里人。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="桃花沟沟口的石墙与桃林，守林人家的院子">
+            <span class="card-tag">守林人</span>
+          </div>
+          <div class="card-body">
+            <h3>沟口的老周家</h3>
+            <p>老周守了二十年的林。春天数花期，秋天巡防火线，冬天修栅栏。他家的堂屋里挂着一张手绘的沟道图，哪里有泉水、哪里有塌方，他记得比地图还细。</p>
+            <span class="card-meta"><span>沟口 · 石墙院</span><span>守林 20 年</span></span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="桃花沟山腰的蜂场木箱与山里的养蜂人">
+            <span class="card-tag">养蜂人</span>
+          </div>
+          <div class="card-body">
+            <h3>半坡的蜂场</h3>
+            <p>蜂箱沿山腰一字排开，靠的是桃花沟的野花。山里人早晨先看风向，再看花，才知道蜂群今天去哪儿。桃花蜜清浅，带着一点山泉的凉意。</p>
+            <span class="card-meta"><span>半坡 · 三十箱蜂</span><span>花期 3–5 月</span></span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=70" alt="桃花沟人家的院子里晾晒的野茶与柴火">
+            <span class="card-tag">种茶人</span>
+          </div>
+          <div class="card-body">
+            <h3>溪边的茶院</h3>
+            <p>茶院贴着溪水建，屋里常年飘着炭火味。山里人采茶讲究早，清明前一天的茶最鲜。院里那张旧石桌，被前来讨茶喝的人坐得发亮。</p>
+            <span class="card-meta"><span>溪边 · 茶园两亩</span><span>春茶最要紧</span></span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="桃花沟山顶的梯田与石块垒成的田埂">
+            <span class="card-tag">耕作者</span>
+          </div>
+          <div class="card-body">
+            <h3>山顶的梯田人家</h3>
+            <p>六层梯田从山腰垒到山顶，土是运上来的，水是引上去的。一家人种玉米、种豆子，也种点山中少见的小米。秋收那天，全家上山住三天。</p>
+            <span class="card-meta"><span>山顶 · 六层梯田</span><span>秋收在九月</span></span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" alt="桃花沟深处的溪谷与山泉，守泉人家的石砌水池">
+            <span class="card-tag">守泉人</span>
+          </div>
+          <div class="card-body">
+            <h3>深谷的守泉人</h3>
+            <p>沟里最后一户人家，守着一眼四季不枯的山泉。山里人挑水不走大路，专拣石阶窄处过。泉水清得能看见池底的石子，夏天冰凉，冬天不冻。</p>
+            <span class="card-meta"><span>深谷 · 一线山泉</span><span>四季不断流</span></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="seasons" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Four Seasons</span>
+        <h2>桃花沟的四季：山里人怎么跟着节气走</h2>
+        <p>桃花沟的节奏藏在节气里。山里人不说月份，说“桃花开的时候》《蜂群起飞的时候》《溪水变清的时候》。这些说法听着模糊，却比日历更准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="month">三月</span>
+          <div>
+            <h3>桃花开，修枝与采蜜</h3>
+            <p>三月中旬桃花沟进入花期，山里人早上修枝，午后看蜂。桃林下铺一层旧布，落花收起来做花茶。花期只有十天左右，人人都在赶时间。</p>
+          </div>
+        </li>
+        <li>
+          <span class="month">五月</span>
+          <div>
+            <h3>雨后山涧，春茶与野菜</h3>
+            <p>五月雨水多，溪谷涨水。山里人趁雨停的半天采茶，一芽一叶，手上都要轻。野菜也在这时候冒头，院里的饭桌会多一道清苦味道。</p>
+          </div>
+        </li>
+        <li>
+          <span class="month">七月</span>
+          <div>
+            <h3>夜宿山梁，避暑与晾晒</h3>
+            <p>七月热得厉害，山里人把铺盖搬到山梁上睡，风从谷口灌进来。白天晒的是山货、笋干和豆角，夜里听得见溪水声。</p>
+          </div>
+        </li>
+        <li>
+          <span class="month">九月</span>
+          <div>
+            <h3>秋收梯田，赶在霜前</h3>
+            <p>九月的桃花沟最忙。梯田里的玉米要赶在霜降前收完，山里人全家上阵，晚上点着灯剥玉米，院子里堆成小山。</p>
+          </div>
+        </li>
+        <li>
+          <span class="month">十一月</span>
+          <div>
+            <h3>入冬防火，修屋储柴</h3>
+            <p>入冬后沟里安静，山里人开始修屋顶、补窗纸、储柴火。守林的老周会带人走一遍防火线，一次巡查要走两天。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Trails</span>
+        <h2>桃花沟徒步路线：沿山谷走一遍山里人的路</h2>
+        <p>以下三条路线都沿桃花沟主沟展开，起点均在沟口。用搜索框或标签筛选，快速找到合适的路线。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="routeSearch" class="skip-link">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索路线、难度或关键词，如：溪谷 / 轻松 / 观景" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="路线标签筛选">
+          <button class="chip selected" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="轻松" aria-pressed="false">轻松</button>
+          <button class="chip" data-tag="中等" aria-pressed="false">中等</button>
+          <button class="chip" data-tag="观景" aria-pressed="false">观景</button>
+          <button class="chip" data-tag="溪谷" aria-pressed="false">溪谷</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 4 条路线。</p>
+
+      <div class="card-grid" id="routeGrid">
+        <article class="card route-card" data-tags="轻松 观景 溪谷" data-keywords="溪谷 石桥 老屋 十里 桃花 主沟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="桃花沟主沟的溪谷与石桥，山里人日常经过的缓坡小径">
+            <span class="card-tag">轻松 · 观景</span>
+          </div>
+          <div class="card-body">
+            <h3>主沟慢行线</h3>
+            <p>从沟口石墙出发，沿溪而上，经三座石桥，抵达溪边茶院。全程平缓，适合第一次到桃花沟的人。沿途可停十二处观景点。</p>
+            <span class="card-meta"><span>约 4.2 公里</span><span>2 小时</span></span>
+          </div>
+        </article>
+        <article class="card route-card" data-tags="中等 观景 桃花" data-keywords="桃林 半坡 花期 山坡 观景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="桃花沟半坡的桃林小径，春天花开成片">
+            <span class="card-tag">中等 · 花期</span>
+          </div>
+          <div class="card-body">
+            <h3>桃林半坡线</h3>
+            <p>从沟口折向北坡，穿过桃林到半坡蜂场，再沿石阶下到溪边。三月来看花最合适，能遇见修枝的养蜂人，也能在坡顶看见整条桃花沟。</p>
+            <span class="card-meta"><span>约 5.6 公里</span><span>2.5 小时</span></span>
+          </div>
+        </article>
+        <article class="card route-card" data-tags="中等 溪谷" data-keywords="溪谷 山泉 深谷 守泉人 石阶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="桃花沟深处溪谷，石阶与山泉，通向守泉人的小院">
+            <span class="card-tag">中等 · 溪谷</span>
+          </div>
+          <div class="card-body">
+            <h3>深谷守泉线</h3>
+            <p>过溪边茶院再往里走，路变窄，石阶也陡。终点是守泉人家的山泉水池。雨后路滑，建议结伴。山里人说，这口泉水喝了就不想走。</p>
+            <span class="card-meta"><span>约 6.9 公里</span><span>3.5 小时</span></span>
+          </div>
+        </article>
+        <article class="card route-card" data-tags="中等 观景" data-keywords="梯田 山顶 秋收 日出 山梁">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="桃花沟山顶梯田与山梁日出，山里人秋收的田地">
+            <span class="card-tag">中等 · 日出</span>
+          </div>
+          <div class="card-body">
+            <h3>梯田山梁线</h3>
+            <p>沿梯田逐层向上，走到山梁可俯瞰整条桃花沟。适合清晨出发，看日出把桃林染成浅金色。九月能看到秋收的山里人，院子里全是玉米。</p>
+            <span class="card-meta"><span>约 5.1 公里</span><span>3 小时</span></span>
+          </div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>没有匹配的路线，换个关键词或清除标签试试。</div>
+    </div>
+  </section>
+
+  <section id="notes" class="alt-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Notes</span>
+        <h2>山野手记：桃花沟里的日常记录</h2>
+        <p>下面是近期的几则山野手记，记录桃花沟里的人和事。点赞、收藏或复制链接，都能看到即时反馈。</p>
+      </div>
+      <div class="note-list">
+        <article class="note">
+          <div class="note-head">
+            <h3>桃花沟的第一场薄雾</h3>
+            <span class="note-date">2026/11/28</span>
+          </div>
+          <p>早上六点，沟里起了一层薄雾。山里人说这是入冬的信号。老周已经把防火线走了一半，鞋底沾着泥，手里还拎着一壶热水。雾散得慢，桃枝上的霜留到九点。</p>
+          <div class="note-actions">
+            <button class="act like" data-count="36">赞 <span>36</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy" data-url="https://taohuagou-valley.example.com/notes/mist">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="note-head">
+            <h3>半坡蜂场的春天来得早</h3>
+            <span class="note-date">2026/11/19</span>
+          </div>
+          <p>半坡的蜂箱在二月末就陆续打开了。山里人看风向、看花苞，判断蜂群什么时候起飞。今年的花苞比往年早了几天，采蜜的时节也跟着往前挪。桃花蜜的颜色清浅，带着山泉的凉意。</p>
+          <div class="note-actions">
+            <button class="act like" data-count="28">赞 <span>28</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy" data-url="https://taohuagou-valley.example.com/notes/bees">复制链接</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="note-head">
+            <h3>溪边茶院的老石桌</h3>
+            <span class="note-date">2026/11/06</span>
+          </div>
+          <p>桃花沟的茶院建在溪边，院里那张石桌从山里人记事起就在。清明前一天的茶最鲜，采茶人天不亮就上山，回来时袖子都湿了。石桌旁常有人坐下来讨茶喝，喝完再聊两句沟里的事。</p>
+          <div class="note-actions">
+            <button class="act like" data-count="41">赞 <span>41</span></button>
+            <button class="act save">收藏</button>
+            <button class="act copy" data-url="https://taohuagou-valley.example.com/notes/tea">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;font-size:.9rem;color:var(--ink-400);">有想分享的桃花沟故事？<button class="chip" id="openSubmit">投稿到山野手记</button></p>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gallery</span>
+        <h2>桃花沟影像：山里人的一天</h2>
+        <p>以下画面均来自桃花沟日常：清晨的石阶、午后的桃林、傍晚的茶院、入冬的山梁。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="桃花沟清晨的山径，石阶通向山里人的院子">
+          <figcaption>清晨山径</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="桃花沟午后的桃林，阳光穿过枝叶落在石墙上">
+          <figcaption>午后桃林</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=700&q=70" alt="桃花沟傍晚的山梁，远处是层层叠叠的山脊">
+          <figcaption>傍晚山梁</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=700&q=70" alt="桃花沟入冬的溪水与石桥，水清见底">
+          <figcaption>入冬溪水</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="alt-white">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="kicker" style="color:var(--peach-300);font-size:.8rem;letter-spacing:.18em;font-weight:700;">Visit</span>
+          <h2>来桃花沟，先跟山里人打声招呼</h2>
+          <p>桃花沟没有门票，也没有商业街。进沟前请在沟口石墙旁登记，带上垃圾袋，不采摘桃林里正在开花的枝条。山里人会给你指路，也会告诉你哪里能停、哪里能住。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于桃花沟与山里人的常见疑问</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在页面底部留言反馈。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q">桃花沟的最佳到访时间是什么时候？</button>
+          <div class="faq-a"><p>三月中旬桃花沟进入花期，是看桃林最好的时候，但人也最多。若偏好安静，五月雨后和九月秋收也值得来；入冬后沟里安静，适合看山梁和溪水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">桃花沟适合带小孩一起徒步吗？</button>
+          <div class="faq-a"><p>主沟慢行线全程平缓，约四公里，适合带孩子。桃林半坡线有陡一点的石阶，深谷守泉线雨后易滑，建议结伴并穿防滑鞋。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">桃花沟的山里人家提供住宿吗？</button>
+          <div class="faq-a"><p>沟内仅沟口和溪边茶院附近有少量民宿，需要提前预约。山里人家更愿意招待喝茶的客人，住宿以安静干净为主，不设标准客房服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">在桃花沟可以买到桃花蜜和春茶吗？</button>
+          <div class="faq-a"><p>半坡蜂场的桃花蜜在花期结束后才有，溪边茶院的春茶在清明前后可买。山里人不会推销，通常要问一句才拿出存货。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">“第一章山里的人桃花沟”是什么意思？</button>
+          <div class="faq-a"><p>这是桃花沟山谷故事的开篇章节名，意思是先写山里的人，再写桃花沟的风景。第一章以下，接下来会继续写桃林、溪谷与四季的山野生活。</p></div>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;"><button class="chip" id="openReport">反馈内容问题</button></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>第一章山里的人桃花沟</h4>
+        <p style="font-size:.9rem;">桃花沟山谷故事，记录山里人的日常、桃花沟的四季风物与山野生活。本站内容为山谷手记，供到访者了解桃花沟的人和路。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">山谷开篇</a></li>
+          <li><a href="#families">山里人家</a></li>
+          <li><a href="#seasons">四季山野</a></li>
+          <li><a href="#routes">徒步路线</a></li>
+          <li><a href="#notes">山野手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>山野联系</h4>
+        <ul>
+          <li><a href="#visit">到访须知</a></li>
+          <li><a href="#gallery">桃花沟影像</a></li>
+          <li><button class="chip" id="openSubmit2" style="border-color:rgba(255,255,255,.3);color:#cfe3d6;">投稿入口</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花沟山谷故事 · 第一章山里的人桃花沟</span>
+      <span>山谷手记 · 山里人 · 桃花沟</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿到山野手记</h3>
+    <p>写下你在桃花沟遇见的人或事，我们会整理后发布在山野手记中。</p>
+    <textarea id="modalText" placeholder="例如：在桃花沟沟口遇到的老周，告诉我今年花期比往年早……"></textarea>
+    <div style="display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end;">
+      <button class="btn btn-ghost" id="modalCancel" style="color:var(--ink-600);border-color:var(--sand-100);background:var(--sand-50);">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 路线搜索 + 标签筛选 */
+  var routeCards = Array.prototype.slice.call(document.querySelectorAll('.route-card'));
+  var searchInput = document.getElementById('routeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chips .chip'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    routeCards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var kw = (card.dataset.keywords || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 条路线。' + (q ? '关键词：“' + searchInput.value.trim() + '”' : '');
+    emptyState.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('selected');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这篇桃花沟手记' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到你的山野清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || window.location.href;
+      function done(){
+        btn.textContent = '已复制';
+        showToast('链接已复制，分享给想来桃花沟的朋友吧');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalSubmit = document.getElementById('modalSubmit');
+  function openModal(title, placeholder, submitLabel){
+    modalTitle.textContent = title;
+    modalText.placeholder = placeholder;
+    modalSubmit.textContent = submitLabel;
+    modalText.value = '';
+    modal.classList.add('show');
+    modalText.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  function bindOpen(id, title, ph, label){
+    var el = document.getElementById(id);
+    if(el){ el.addEventListener('click', function(){ openModal(title, ph, label); }); }
+  }
+  bindOpen('openSubmit', '投稿到山野手记', '写下你在桃花沟遇见的人或事……', '提交');
+  bindOpen('openSubmit2', '投稿到山野手记', '写下你在桃花沟遇见的人或事……', '提交');
+  bindOpen('openReport', '反馈内容问题', '请描述你认为需要修正的桃花沟内容……', '提交反馈');
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalSubmit.addEventListener('click', function(){
+    if(!modalText.value.trim()){
+      showToast('请先填写内容再提交');
+      return;
+    }
+    closeModal();
+    showToast('已收到，感谢你对桃花沟手记的支持');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '第一章山里的人桃花沟', text: '桃花沟里的山里人与四季山野生活', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制上方链接，分享给朋友');
+    }
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
